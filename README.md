@@ -109,6 +109,15 @@ Output: Full competitive intelligence report with Executive Summary, SWOT Analys
 - Risks & Opportunities
 - Conclusion
 
-## Resume Bullet
+## Screenshots
 
-> Built a hierarchical multi-agent research system using LangGraph with ReAct reasoning, self-reflection loops, and autonomous delegation, integrated with Tavily Search API and LangSmith observability to generate McKinsey-style competitive intelligence reports autonomously.
+### 🖥️ App UI
+![App UI](screenshots/preview0.png)
+
+### 📊 Sample Report
+![Report](screenshots/preview1.webp)
+![Report](screenshots/preview2.webp)
+![Report](screenshots/preview3.webp)
+
+
+
